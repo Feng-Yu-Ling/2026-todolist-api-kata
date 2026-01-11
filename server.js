@@ -272,4 +272,4 @@ const server = http.createServer(requestListener);
 雲端：外部真正的網址通常不是 localhost，而是平台給的 domain
 透過將 PORT 印出，可以確認有沒有用到平台指定的 PORT
 */
-server.listen(3005);
+server.listen(process.env.PORT || 3005);
